@@ -1,0 +1,25 @@
+# Secrets — never commit these
+.env
+credentials.json
+token.json
+
+# Runtime data — contains PII and prospect information
+search_cache.json
+pipeline_data.json
+send_log.csv
+*.csv
+
+# Exports folder (generated CSVs with prospect data)
+Exports/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Logo (not part of the open-source tool)
+logo.png
